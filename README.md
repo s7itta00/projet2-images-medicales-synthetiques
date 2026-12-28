@@ -17,6 +17,8 @@ Ce projet génère des images de dermoscopie **synthétiques** à partir de Derm
 | `demo/` | Démo Gradio (dans le notebook) et vidéo de démonstration |
 | `data/` | Fiche des données (les images ne sont pas stockées dans le dépôt) |
 | `docs/` | Licences et réflexion éthique |
+| `report/` | Rapport final (Word et PDF) |
+| `presentation/` | Diapositives de la soutenance (PowerPoint) |
 
 ## Lancer le projet
 
